@@ -44,14 +44,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem 2rem;
-    background-color: var(--color-surface);
+    background-color: var(--color-primary);
     border-bottom: 1px solid var(--color-border);
 }
 
 .logo a {
     font-size: 1.25rem;
     font-weight: 700;
-    color: var(--color-primary);
+    color: var(--color-surface);
     text-decoration: none;
 }
 
@@ -62,7 +62,7 @@ body {
 }
 
 .nav-links a {
-    color: var(--color-muted);
+    color: var(--color-tint);
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s ease;
@@ -70,13 +70,15 @@ body {
 
 .nav-links a:hover,
 .nav-links a:focus {
-    color: var(--color-primary);
+    color: var(--color-surface);
 }
 
 .nav-links a.active {
     color: var(--color-primary);
-    border-bottom: 2px solid var(--color-primary);
-    padding-bottom: 0.25rem;
+    background-color: var(--color-surface);
+    border-bottom: 2px solid var(--color-surface);
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius);
 }
 
 /* 4. Skip Link & Visible Keyboard Focus */
@@ -144,8 +146,9 @@ textarea:focus-visible,
 .card {
     flex: 1 1 calc(33.333% - 1.5rem);
     min-width: 0;
-    background-color: var(--color-surface);
+    background-color: var(--color-tint);
     border: 1px solid var(--color-border);
+    border-top: 4px solid var(--color-primary);
     border-radius: var(--radius);
     padding: 1.75rem;
     display: flex;
