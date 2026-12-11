@@ -188,8 +188,8 @@ textarea:focus-visible,
 }
 
 /* 7. Section Headings & Project Groups */
-.project-group .card + .card {
-    margin-top: 1.5rem;
+.project-group {
+    margin-bottom: 2.5rem;
 }
 
 .section-title,
