@@ -203,6 +203,52 @@ textarea:focus-visible,
     justify-content: flex-start;
 }
 
+/* 7A. Domains: Applied Fields Card Spacing */
+#applied-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#applied-fields > h2 {
+    margin-bottom: 0;
+}
+
+#applied-fields > .card {
+    flex: none;
+    width: 100%;
+}
+
+
+/* 7B. Home: Consistent Three-Column Portfolio Grid */
+.home-sections .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.home-sections .card {
+    height: 100%;
+}
+
+
+/* 7C. Projects: Consistent Two-Column Coursework Grid */
+#computational-thinking .cards-grid,
+#systems-cli .cards-grid,
+#networking-security .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+#computational-thinking .card,
+#systems-cli .card,
+#networking-security .card {
+    height: 100%;
+}
+
 /* 8. Responsive Images, Figures, Code & Tables */
 img {
     max-width: 100%;
@@ -468,6 +514,14 @@ thead th {
 
     .card {
         flex: 1 1 100%;
+    }
+
+    /* Mobile: Display all card grids in one column */
+    .home-sections .cards-grid,
+    #computational-thinking .cards-grid,
+    #systems-cli .cards-grid,
+    #networking-security .cards-grid {
+        grid-template-columns: 1fr;
     }
 }
 
